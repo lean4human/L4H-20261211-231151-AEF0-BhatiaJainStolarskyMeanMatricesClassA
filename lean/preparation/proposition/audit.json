@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The equality test comes first for every parameter, including zero and one. At distinct inputs the exceptional parameters use the continuous values.",
+      "clause": "stolarsky-mean",
+      "conclusion": "The scalar entries are Stolarsky means. The generic denominator is the product of the parameter and the input difference. The identric branch subtracts one inside the exponent.",
+      "definitions": "The four cases give the common value, the logarithmic quotient, the identric exponential and the generic real power with reciprocal exponent.",
+      "dependencies": "Subsection Two dot Nine gives the generic quotient and names its limiting cases. Subsection Two dot Four identifies the logarithmic expression.",
+      "hypotheses": "Distinct positive inputs have distinct logarithms and a nonzero difference. The generic clause excludes parameters zero and one.",
+      "nonvacuity": "Equal and distinct pairs of positive reals can both occur among the entries of matrices allowed by the input hypotheses.",
+      "quantifiers": "The scalar function takes a real parameter and two real arguments. Each use in the conjecture supplies strictly positive inputs.",
+      "scope_and_credit": "The source of the family and its use in Conjecture One is the original paper by Rajendra Bhatia and Tanvi Jain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The representation includes order one. The diagonal and equal values at distinct indices use the same equality branch.",
+      "clause": "finite-matrix",
+      "conclusion": "The result is a square real matrix. The symmetry of the scalar mean gives symmetry of the matrix.",
+      "definitions": "The matrix constructor takes the scalar Stolarsky mean of the values at the row and column indices.",
+      "dependencies": "The matrix constructor uses the scalar mean and the finite indexing and real matrix types from Mathlib.",
+      "hypotheses": "All family members are strictly positive reals. A finite index map may take equal values at distinct indices.",
+      "nonvacuity": "For any positive order the constant family with value one satisfies the hypotheses and realizes a matrix of that order.",
+      "quantifiers": "Each positive order is encoded by a natural number plus one. The two matrix indices range over the entire input family.",
+      "scope_and_credit": "This is the matrix displayed by Bhatia and Jain in Conjecture One. Their introduction gives the same finite indexing setup.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero eigenvalues do not contribute to the count. Singular matrices from repeated nodes are therefore allowed.",
+      "clause": "class-a",
+      "conclusion": "The two conditions are entrywise strict positivity and exactly one strictly positive eigenvalue, as in the original definition.",
+      "definitions": "Over the reals the Hermitian condition is symmetry. The definition counts the Hermitian eigenvalue indices that have strictly positive value.",
+      "dependencies": "The spectral count uses Mathlib Hermitian eigenvalues and finite cardinality. The definition of class A requires no conditional negativity premise.",
+      "hypotheses": "The paper uses symmetric matrices. A nonsymmetric matrix receives count zero in the total Lean definition, so count one enforces symmetry.",
+      "nonvacuity": "A one by one matrix whose single entry is one is symmetric and has one positive entry and one positive eigenvalue.",
+      "quantifiers": "The target checks every matrix entry and the count ranges over the full list of eigenvalues with multiplicity.",
+      "scope_and_credit": "Section One, printed page 207, gives the definition. Bhatia and Jain follow the terminology of Bapat and Raghavan.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The parameter two is included and gives the arithmetic mean. The positive orders include one.",
+      "clause": "upper-range",
+      "conclusion": "The upper branch asserts the class A property for every family meeting the input conditions.",
+      "definitions": "The conclusion uses the previously defined class A predicate and Stolarsky mean matrix.",
+      "dependencies": "The frozen statement depends on the mean and spectral definitions. Parameters three and four are special cases proved in the paper.",
+      "hypotheses": "The parameter is at least two and every input is strictly positive. Repeated nodes remain admissible.",
+      "nonvacuity": "The parameter two and the family consisting of the single input one satisfy the parameter and family hypotheses.",
+      "quantifiers": "The outer real parameter is universal. The target then quantifies over every positive matrix order and every family of that order.",
+      "scope_and_credit": "The upper range is the first assertion of Bhatia and Jain Conjecture One. The fixed Trureturing proof covers it in full.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The logarithmic and identric parameters are included. The positive-order encoding excludes empty witness matrices.",
+      "clause": "lower-range",
+      "conclusion": "The chosen matrix fails class A membership. This reflects the per-parameter reading of the original words this is not always so.",
+      "definitions": "The existential matrix uses the same Stolarsky mean and class A definitions as in the upper branch.",
+      "dependencies": "The fixed three-point theorem supplies at least two positive eigenvalues at each lower parameter, contradicting the count of one.",
+      "hypotheses": "The interval includes zero and excludes two. The witness family has positive order and its values are strictly positive.",
+      "nonvacuity": "Parameters zero and one both satisfy the interval hypotheses. The fixed three-point theorem supplies a positive family at each eligible parameter.",
+      "quantifiers": "Every real parameter in the lower range has its own existentially quantified positive order and positive input family.",
+      "scope_and_credit": "The lower assertion belongs to the same original conjecture. Trureturing proves it with positive three-point counterexamples.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bdf6348086d8e95bd9318effdeadbff06de7d028f73de42983579483dfa21cab",
+  "repository": "lean4human/L4H-20261211-231151-AEF0-BhatiaJainStolarskyMeanMatricesClassA",
+  "reviewer_operation": "site-review-vaU3T0FUwSDlazyrtpjGY0WpriW8lpsbLcD0PH6-KIo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two conjuncts cover Bhatia and Jain Conjecture One on printed page 216. The target supplies the nonempty positive family, continuous scalar definition and positive spectral count used in both ranges. The lower wording is read per parameter, as in the fixed dossier and Blueprint. The original paper proves selected cases and poses distinct questions at other locations.",
+  "source_digest": "4f6c531fe89458abf067ad926001c2c9baeebc7b2b37be7cd94aadcd4d9724c1",
+  "target_id": "proposition"
+}
