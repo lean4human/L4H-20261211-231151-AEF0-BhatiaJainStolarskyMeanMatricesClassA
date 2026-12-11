@@ -24,6 +24,30 @@
           "value": "猜想确定了哪些非负参数使该参数下的所有有限 Stolarsky 平均矩阵都恰有一个正特征值，从而把标量平均的实参数与所得矩阵的惯性联系起来。"
         }
       },
+      "review": {
+        "boundary_cases": "Equal arguments use their common value. The lower range includes the logarithmic and identric means at zero and one. The arithmetic mean at two is in the upper range.",
+        "correspondence": {
+          "conclusion": "All eligible matrices belong to class A at or above two. For each smaller nonnegative parameter a positive finite family gives a matrix outside class A.",
+          "correspondence": "The target specifies the scalar branches, finite mean matrix and positive eigenvalue count. Its conjuncts express the universal upper claim and the per-parameter lower counterexample claim.",
+          "definitions": "Section One defines the positive-entry symmetric matrix class. Subsection Nine defines the scalar mean and identifies its continuous cases, including the logarithmic mean defined in subsection Four.",
+          "hypotheses": "Input families are finite, nonempty and positive, and can repeat values. The conjecture treats the two specified ranges of nonnegative real parameters.",
+          "reviewer": "site-review-vaU3T0FUwSDlazyrtpjGY0WpriW8lpsbLcD0PH6-KIo",
+          "scope": "Both conjuncts are part of Conjecture One. The geometric mean comparisons and the conditional negativity question for a quadratic power kernel have separate locations in the paper.",
+          "source_statement": "Bhatia and Jain Conjecture One, printed page 216 in Section Two, subsection Nine, states the two parameter ranges of the class A property for Stolarsky mean matrices."
+        },
+        "dependencies": "The target uses Mathlib real functions and Hermitian eigenvalues. The proof cites the fixed Trureturing upper result and three-point lower witnesses.",
+        "domains": "The inputs are positive reals indexed by a nonempty finite type. The parameter is real and the order is a natural number plus one.",
+        "evidence": {
+          "audit_sha256": "bc761343c84826f0e112f9c88a1eb39eeb6f3a847d0fe5a76c6faa25ee66edbc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bdf6348086d8e95bd9318effdeadbff06de7d028f73de42983579483dfa21cab"
+        },
+        "nonvacuity": "Constant positive input families exist at every positive order. The lower witness must have positive order, with order three supplied by the fixed development.",
+        "preparer": "site-publication-10d0ffce7dcce46bbcd87f57fe226cc36ff68743",
+        "reviewer": "site-review-vaU3T0FUwSDlazyrtpjGY0WpriW8lpsbLcD0PH6-KIo",
+        "source_sha256": "4f6c531fe89458abf067ad926001c2c9baeebc7b2b37be7cd94aadcd4d9724c1",
+        "target_digest": "b776424a7a8adaebc39432aa51b7594530e72f784d8e985c13917b02d8e793f2"
+      },
       "source": {
         "authors": [
           "Rajendra Bhatia",
@@ -35,7 +59,7 @@
         "revision": "10d0ffce7dcce46bbcd87f57fe226cc36ff68743",
         "sha256": "4f6c531fe89458abf067ad926001c2c9baeebc7b2b37be7cd94aadcd4d9724c1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b776424a7a8adaebc39432aa51b7594530e72f784d8e985c13917b02d8e793f2"
     }
   }
