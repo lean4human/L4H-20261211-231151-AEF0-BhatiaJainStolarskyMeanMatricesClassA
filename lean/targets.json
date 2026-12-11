@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-231151-AEF0-BhatiaJainStolarskyMeanMatricesClassA",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For positive real numbers $a,b$ and a real parameter $\\gamma$, define the Stolarsky mean by\n\n$$\nS_\\gamma(a,b)=\n\\begin{cases}\na, & a=b,\\\\[2pt]\n\\dfrac{a-b}{\\log a-\\log b}, & a\\ne b,\\ \\gamma=0,\\\\[6pt]\n\\exp\\!\\left(\\dfrac{a\\log a-b\\log b}{a-b}-1\\right), & a\\ne b,\\ \\gamma=1,\\\\[6pt]\n\\left(\\dfrac{a^\\gamma-b^\\gamma}{\\gamma(a-b)}\\right)^{1/(\\gamma-1)}, & a\\ne b,\\ \\gamma\\notin\\{0,1\\}.\n\\end{cases}\n$$\n\nFor a positive integer $n$ and positive real numbers $\\lambda_1,\\ldots,\\lambda_n$, set $M_\\gamma=[S_\\gamma(\\lambda_i,\\lambda_j)]_{i,j=1}^n$. A real symmetric matrix is in class $\\mathcal{A}$ if all its entries are strictly positive and it has exactly one strictly positive eigenvalue, counted with multiplicity.\n\n1. For every real $\\gamma\\ge 2$, every such $M_\\gamma$ belongs to class $\\mathcal{A}$.\n2. For each real $\\gamma$ with $0\\le\\gamma<2$, there exist a positive integer $n$ and positive inputs $\\lambda_1,\\ldots,\\lambda_n$ for which $M_\\gamma$ lies outside class $\\mathcal{A}$.",
+          "title": "Bhatia–Jain Conjecture One on Stolarsky mean matrices",
+          "value": "For nonnegative parameters, the conjecture identifies when all finite Stolarsky mean matrices have exactly one positive eigenvalue. It connects the real parameter of a scalar mean with the inertia of the matrices it generates."
+        },
+        "zh": {
+          "statement": "对正实数 $a,b$ 与实参数 $\\gamma$，定义 Stolarsky 平均\n\n$$\nS_\\gamma(a,b)=\n\\begin{cases}\na, & a=b,\\\\[2pt]\n\\dfrac{a-b}{\\log a-\\log b}, & a\\ne b,\\ \\gamma=0,\\\\[6pt]\n\\exp\\!\\left(\\dfrac{a\\log a-b\\log b}{a-b}-1\\right), & a\\ne b,\\ \\gamma=1,\\\\[6pt]\n\\left(\\dfrac{a^\\gamma-b^\\gamma}{\\gamma(a-b)}\\right)^{1/(\\gamma-1)}, & a\\ne b,\\ \\gamma\\notin\\{0,1\\}.\n\\end{cases}\n$$\n\n对正整数 $n$ 和正实数 $\\lambda_1,\\ldots,\\lambda_n$，令 $M_\\gamma=[S_\\gamma(\\lambda_i,\\lambda_j)]_{i,j=1}^n$。若实对称矩阵的每个元素都严格为正，且恰有一个严格为正的特征值（按重数计），则称该矩阵属于 $\\mathcal{A}$ 类。\n\n1. 对每个实参数 $\\gamma\\ge 2$，每个这样的 $M_\\gamma$ 都属于 $\\mathcal{A}$ 类。\n2. 对每个满足 $0\\le\\gamma<2$ 的实参数 $\\gamma$，存在正整数 $n$ 及正数 $\\lambda_1,\\ldots,\\lambda_n$，使得 $M_\\gamma$ 不属于 $\\mathcal{A}$ 类。",
+          "title": "Bhatia 与 Jain 关于 Stolarsky 平均矩阵的猜想一",
+          "value": "猜想确定了哪些非负参数使该参数下的所有有限 Stolarsky 平均矩阵都恰有一个正特征值，从而把标量平均的实参数与所得矩阵的惯性联系起来。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Rajendra Bhatia",
+          "Tanvi Jain"
+        ],
+        "locator": "Section Two, subsection Nine, Conjecture One, printed page 216 and PDF page 11",
+        "path": "README.md",
+        "prior_credit": "Bhatia and Jain formulated the conjecture, identified the logarithmic, binomial and arithmetic cases, and proved the cases with parameters three and four. The fixed Trureturing development proves the general upper range and constructs a positive three-point counterexample for every parameter in the lower range.",
+        "revision": "10d0ffce7dcce46bbcd87f57fe226cc36ff68743",
+        "sha256": "4f6c531fe89458abf067ad926001c2c9baeebc7b2b37be7cd94aadcd4d9724c1"
+      },
+      "state": "preparing",
+      "target_digest": "b776424a7a8adaebc39432aa51b7594530e72f784d8e985c13917b02d8e793f2"
+    }
+  }
 }
